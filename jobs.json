@@ -1,5 +1,14 @@
 {
-  "last_updated": "2026-12-02T10:25:53.185123+00:00",
+  "last_updated": "2026-12-03T14:46:01.168445+00:00",
   "freshness_window_days": 5,
-  "jobs": []
+  "jobs": [
+    {
+      "title": "Technical Support Specialist",
+      "company": "Air Wisconsin Airlines",
+      "location": "Saint Francis, Milwaukee County",
+      "posted": "2026-12-03T08:36:56Z",
+      "url": "https://www.adzuna.com/details/5988093437?utm_medium=api&utm_source=9f1063e3",
+      "source": "Adzuna (redirect link)"
+    }
+  ]
 }
