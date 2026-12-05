@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-04T20:30:42.728437+00:00",
+  "last_updated": "2026-12-05T04:08:53.101055+00:00",
   "freshness_window_days": 5,
   "jobs": [
+    {
+      "title": "Debug Technician",
+      "company": "Foxconn WI",
+      "location": "Mount Pleasant, Racine County",
+      "posted": "2026-12-04T22:37:59Z",
+      "url": "https://www.adzuna.com/land/ad/5990384265?se=UsSMlGHw8RGU6tOc0o34Tw&utm_medium=api&utm_source=9f1063e3&v=E91A582ED929789BB519AE8748BE5E4664C21C4E",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Technician 1 Bilingual (Spanish)- Help Desk Support",
+      "company": "Maximus",
+      "location": "Milwaukee, Milwaukee County",
+      "posted": "2026-12-04T20:15:07Z",
+      "url": "https://www.adzuna.com/details/5990245020?utm_medium=api&utm_source=9f1063e3",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Customer Service - Help Desk Support",
+      "company": "Maximus",
+      "location": "Milwaukee, Milwaukee County",
+      "posted": "2026-12-04T20:15:06Z",
+      "url": "https://www.adzuna.com/details/5990244732?utm_medium=api&utm_source=9f1063e3",
+      "source": "Adzuna (redirect link)"
+    },
     {
       "title": "Technical Support Specialist",
       "company": "Air Wisconsin Airlines",
