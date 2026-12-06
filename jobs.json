@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-06T03:44:23.709287+00:00",
+  "last_updated": "2026-12-06T20:05:25.047420+00:00",
   "freshness_window_days": 5,
   "jobs": [
+    {
+      "title": "Technical Support Specialist Tier 2",
+      "company": "Marmon Holdings",
+      "location": "Milwaukee, Milwaukee County",
+      "posted": "2026-12-06T06:31:18Z",
+      "url": "https://www.adzuna.com/details/5992264223?utm_medium=api&utm_source=9f1063e3",
+      "source": "Adzuna (redirect link)"
+    },
     {
       "title": "Technician 1 Bilingual (Spanish)- Help Desk Support",
       "company": "Maximus",
       "location": "Milwaukee, Milwaukee County",
       "posted": "2026-12-04T20:15:07Z",
       "url": "https://www.adzuna.com/details/5990245020?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "IT Support Specialist - Tier II",
-      "company": "Cottonwood Residential",
-      "location": "Milwaukee, Milwaukee County",
-      "posted": "2026-12-04T08:40:18Z",
-      "url": "https://www.adzuna.com/details/5989659346?utm_medium=api&utm_source=9f1063e3",
       "source": "Adzuna (redirect link)"
     }
   ]
