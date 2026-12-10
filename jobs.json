@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-08T23:18:58.926330+00:00",
+  "last_updated": "2026-12-10T02:39:47.066109+00:00",
   "freshness_window_days": 5,
   "jobs": [
     {
-      "title": "Help Desk Technician",
-      "company": "Compunnel",
-      "location": "Franklin, Milwaukee County",
-      "posted": "2026-12-08T08:22:36Z",
-      "url": "https://www.adzuna.com/details/5994612499?utm_medium=api&utm_source=9f1063e3",
+      "title": "Electro-Mechanical Technical Support Specialist I",
+      "company": "Nucor",
+      "location": "Jackson, Washington County",
+      "posted": "2026-12-09T09:12:40Z",
+      "url": "https://www.adzuna.com/details/5996098735?utm_medium=api&utm_source=9f1063e3",
       "source": "Adzuna (redirect link)"
     },
     {
-      "title": "Manager, IT Operations - Full-Time",
-      "company": "North Shore Health Support Center",
-      "location": "Milwaukee, Milwaukee County",
-      "posted": "2026-12-07T23:13:24Z",
-      "url": "https://www.adzuna.com/details/5994079877?utm_medium=api&utm_source=9f1063e3",
+      "title": "US-Technical Specialist",
+      "company": "Apple",
+      "location": "Elm Grove, Waukesha County",
+      "posted": "2026-12-09T03:26:41Z",
+      "url": "https://www.adzuna.com/details/5995753187?utm_medium=api&utm_source=9f1063e3",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -24,14 +24,6 @@
       "location": "Milwaukee, Milwaukee County",
       "posted": "2026-12-06T06:31:18Z",
       "url": "https://www.adzuna.com/details/5992264223?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Technician 1 Bilingual (Spanish)- Help Desk Support",
-      "company": "Maximus",
-      "location": "Milwaukee, Milwaukee County",
-      "posted": "2026-12-04T20:15:07Z",
-      "url": "https://www.adzuna.com/details/5990245020?utm_medium=api&utm_source=9f1063e3",
       "source": "Adzuna (redirect link)"
     }
   ]
