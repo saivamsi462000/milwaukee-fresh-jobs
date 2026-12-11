@@ -1,21 +1,53 @@
 {
-  "last_updated": "2026-12-10T02:39:47.066109+00:00",
+  "last_updated": "2026-12-11T05:33:31.702906+00:00",
   "freshness_window_days": 5,
   "jobs": [
+    {
+      "title": "End-User Device Deskside Technician",
+      "company": "Apex Systems",
+      "location": "Saint Francis, Milwaukee County",
+      "posted": "2026-12-10T13:36:29Z",
+      "url": "https://www.adzuna.com/land/ad/5998244796?se=xoDZYyT18RG54YGDmfflhw&utm_medium=api&utm_source=9f1063e3&v=48490C60E3969D445F25F22F8C68CF3B411C2754",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "IT Site Services Support Specialist",
+      "company": "Brunswick Boat Group",
+      "location": "Menomonee Falls, Waukesha County",
+      "posted": "2026-12-10T10:32:40Z",
+      "url": "https://www.adzuna.com/details/5997999978?utm_medium=api&utm_source=9f1063e3",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "IT Site Services Support Specialist",
+      "company": "Brunswick",
+      "location": "Menomonee Falls, Waukesha County",
+      "posted": "2026-12-10T08:28:29Z",
+      "url": "https://www.adzuna.com/land/ad/5997917860?se=OnQEYyT18RG-J7Typu4gbw&utm_medium=api&utm_source=9f1063e3&v=F8D1268A08F28C25E8B6E7C16D45CF0C9D6EFDD5",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "IT Site Services Support Specialist",
+      "company": "Brunswick",
+      "location": "Menomonee Falls, Waukesha County",
+      "posted": "2026-12-10T08:28:29Z",
+      "url": "https://www.adzuna.com/land/ad/5997917860?se=vqqYZCT18RGPMNbFGNzVZg&utm_medium=api&utm_source=9f1063e3&v=F8D1268A08F28C25E8B6E7C16D45CF0C9D6EFDD5",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Senior Desktop Support Technician",
+      "company": "NTT America, Inc.",
+      "location": "West Milwaukee, Milwaukee County",
+      "posted": "2026-12-10T08:25:53Z",
+      "url": "https://www.adzuna.com/land/ad/5997907979?se=xoDZYyT18RG54YGDmfflhw&utm_medium=api&utm_source=9f1063e3&v=21FA3EC743C704C9D4D2E048B04B6963F1E47D68",
+      "source": "Adzuna (redirect link)"
+    },
     {
       "title": "Electro-Mechanical Technical Support Specialist I",
       "company": "Nucor",
       "location": "Jackson, Washington County",
       "posted": "2026-12-09T09:12:40Z",
       "url": "https://www.adzuna.com/details/5996098735?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "US-Technical Specialist",
-      "company": "Apple",
-      "location": "Elm Grove, Waukesha County",
-      "posted": "2026-12-09T03:26:41Z",
-      "url": "https://www.adzuna.com/details/5995753187?utm_medium=api&utm_source=9f1063e3",
       "source": "Adzuna (redirect link)"
     },
     {
