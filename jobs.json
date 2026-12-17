@@ -1,38 +1,5 @@
 {
-  "last_updated": "2026-12-16T20:54:10.866217+00:00",
+  "last_updated": "2026-12-17T03:05:53.675055+00:00",
   "freshness_window_days": 5,
-  "jobs": [
-    {
-      "title": "Desktop Support Administrator",
-      "company": "TEKsystems c/o Allegis Group",
-      "location": "Pewaukee, Waukesha County",
-      "posted": "2026-12-11T21:44:04Z",
-      "url": "https://www.adzuna.com/land/ad/6000487817?se=JLBf05L58RGdMLHS8Wu_gw&utm_medium=api&utm_source=9f1063e3&v=C8D629CE051B4C34F73E2F42B66D2DDD0A1712F9",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Administrator",
-      "company": "TEKsystems c/o Allegis Group",
-      "location": "Pewaukee, Waukesha County",
-      "posted": "2026-12-11T21:44:04Z",
-      "url": "https://www.adzuna.com/land/ad/6000487817?se=tNBJ1JL58RGdMLHS8Wu_gw&utm_medium=api&utm_source=9f1063e3&v=C8D629CE051B4C34F73E2F42B66D2DDD0A1712F9",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Administrator",
-      "company": "TEKsystems c/o Allegis Group",
-      "location": "Pewaukee, Waukesha County",
-      "posted": "2026-12-11T21:44:04Z",
-      "url": "https://www.adzuna.com/land/ad/6000487817?se=BLwh1ZL58RGdMLHS8Wu_gw&utm_medium=api&utm_source=9f1063e3&v=C8D629CE051B4C34F73E2F42B66D2DDD0A1712F9",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Administrator",
-      "company": "TEKsystems c/o Allegis Group",
-      "location": "Pewaukee, Waukesha County",
-      "posted": "2026-12-11T21:44:04Z",
-      "url": "https://www.adzuna.com/land/ad/6000487817?se=7lbd1ZL58RGPc_XzyBVRNw&utm_medium=api&utm_source=9f1063e3&v=C8D629CE051B4C34F73E2F42B66D2DDD0A1712F9",
-      "source": "Adzuna (redirect link)"
-    }
-  ]
+  "jobs": []
 }
