@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T20:55:28.167693+00:00",
+  "last_updated": "2026-12-22T03:43:23.982621+00:00",
   "freshness_window_days": 5,
   "jobs": [
     {
@@ -15,7 +15,7 @@
       "company": "TEKsystems",
       "location": "West Milwaukee, Milwaukee County",
       "posted": "2026-12-19T08:30:34Z",
-      "url": "https://www.adzuna.com/land/ad/6011249848?se=HN3W1oD98RGnXsKDd3zf8A&utm_medium=api&utm_source=9f1063e3&v=2C72327701D78E605D4ABEB03974C3D12A91F71E",
+      "url": "https://www.adzuna.com/land/ad/6011249848?se=Cuj807n98RGbGtG1DTeVbA&utm_medium=api&utm_source=9f1063e3&v=2C72327701D78E605D4ABEB03974C3D12A91F71E",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -40,22 +40,6 @@
       "location": "Brown Deer, Milwaukee County",
       "posted": "2026-12-17T23:06:36Z",
       "url": "https://www.adzuna.com/details/6009097137?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Technician",
-      "company": "TEKsystems c/o Allegis Group",
-      "location": "Saint Francis, Milwaukee County",
-      "posted": "2026-12-17T22:05:23Z",
-      "url": "https://www.adzuna.com/land/ad/6009069386?se=HN3W1oD98RGnXsKDd3zf8A&utm_medium=api&utm_source=9f1063e3&v=0E206A67458630ED5ABE15C73BDF00FEF860A683",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Technician",
-      "company": "TEKsystems",
-      "location": "Milwaukee, Milwaukee County",
-      "posted": "2026-12-17T21:46:27Z",
-      "url": "https://www.adzuna.com/details/6009066147?utm_medium=api&utm_source=9f1063e3",
       "source": "Adzuna (redirect link)"
     }
   ]
