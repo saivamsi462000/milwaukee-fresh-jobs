@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-23T03:10:19.945267+00:00",
+  "last_updated": "2026-12-23T18:49:49.515895+00:00",
   "freshness_window_days": 5,
   "jobs": [
+    {
+      "title": "IT Support Specialist (Bilingual)",
+      "company": "STS Technical Services",
+      "location": "Greenfield, Milwaukee County",
+      "posted": "2026-12-23T09:23:48Z",
+      "url": "https://www.adzuna.com/details/6018461230?utm_medium=api&utm_source=9f1063e3",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Electro-Mechanical Technical Support Specialist I",
+      "company": "Nucor",
+      "location": "Jackson, Washington County",
+      "posted": "2026-12-23T09:23:37Z",
+      "url": "https://www.adzuna.com/details/6018460361?utm_medium=api&utm_source=9f1063e3",
+      "source": "Adzuna (redirect link)"
+    },
     {
       "title": "QUALITY ASSURANCE - ENGINEER TECHNICIAN",
       "company": "Bristol Industries LLC",
       "location": "Milwaukee, Milwaukee County",
       "posted": "2026-12-19T20:21:23Z",
       "url": "https://www.adzuna.com/details/6011757235?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Technician",
-      "company": "TEKsystems",
-      "location": "West Milwaukee, Milwaukee County",
-      "posted": "2026-12-19T08:30:34Z",
-      "url": "https://www.adzuna.com/land/ad/6011249848?se=nA_ZX37-8RGN-sI5l7vaeg&utm_medium=api&utm_source=9f1063e3&v=2C72327701D78E605D4ABEB03974C3D12A91F71E",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "IT Support Specialist (Bilingual)",
-      "company": "STS Technical Services",
-      "location": "West Milwaukee, Milwaukee County",
-      "posted": "2026-12-19T01:57:47Z",
-      "url": "https://www.adzuna.com/details/6010731988?utm_medium=api&utm_source=9f1063e3",
       "source": "Adzuna (redirect link)"
     }
   ]
