@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:57:25.174276+00:00",
+  "last_updated": "2026-12-23T03:10:19.945267+00:00",
   "freshness_window_days": 5,
   "jobs": [
     {
@@ -15,7 +15,7 @@
       "company": "TEKsystems",
       "location": "West Milwaukee, Milwaukee County",
       "posted": "2026-12-19T08:30:34Z",
-      "url": "https://www.adzuna.com/land/ad/6011249848?se=4vB9gzn-8RGyMagwGNGV9w&utm_medium=api&utm_source=9f1063e3&v=2C72327701D78E605D4ABEB03974C3D12A91F71E",
+      "url": "https://www.adzuna.com/land/ad/6011249848?se=nA_ZX37-8RGN-sI5l7vaeg&utm_medium=api&utm_source=9f1063e3&v=2C72327701D78E605D4ABEB03974C3D12A91F71E",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -24,22 +24,6 @@
       "location": "West Milwaukee, Milwaukee County",
       "posted": "2026-12-19T01:57:47Z",
       "url": "https://www.adzuna.com/details/6010731988?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "QA Laboratory Technician - 2nd shift",
-      "company": "Saputo",
-      "location": "Franklin, Milwaukee County",
-      "posted": "2026-12-18T02:43:26Z",
-      "url": "https://www.adzuna.com/details/6009361791?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "GIS PROFESSIONALS / Milwaukee, Wisconsin (hybrid) /",
-      "company": "Stellent IT LLC",
-      "location": "Brown Deer, Milwaukee County",
-      "posted": "2026-12-17T23:06:36Z",
-      "url": "https://www.adzuna.com/details/6009097137?utm_medium=api&utm_source=9f1063e3",
       "source": "Adzuna (redirect link)"
     }
   ]
