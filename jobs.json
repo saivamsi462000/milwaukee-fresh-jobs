@@ -1,30 +1,5 @@
 {
-  "last_updated": "2026-12-28T02:43:11.449531+00:00",
+  "last_updated": "2026-12-28T22:09:29.442054+00:00",
   "freshness_window_days": 5,
-  "jobs": [
-    {
-      "title": "IT Support Specialist (Bilingual)",
-      "company": "STS Technical Services",
-      "location": "Greenfield, Milwaukee County",
-      "posted": "2026-12-23T09:23:48Z",
-      "url": "https://www.adzuna.com/details/6018461230?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Electro-Mechanical Technical Support Specialist I",
-      "company": "Nucor",
-      "location": "Jackson, Washington County",
-      "posted": "2026-12-23T09:23:37Z",
-      "url": "https://www.adzuna.com/details/6018460361?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "DevOps / Technical Support Specialist",
-      "company": "Avidity Science",
-      "location": "Waterford, Racine County",
-      "posted": "2026-12-23T04:49:48Z",
-      "url": "https://www.adzuna.com/details/6018093743?utm_medium=api&utm_source=9f1063e3",
-      "source": "Adzuna (redirect link)"
-    }
-  ]
+  "jobs": []
 }
